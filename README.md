@@ -33,7 +33,7 @@
 
 ---
 
-## 📫 Let's Connect
+## 📫 **Let's Connect & Collaborate!**
 
 <p align="center">
   <a href="mailto:fuleshubham89@gmail.com">
@@ -44,14 +44,16 @@
   </a>
 </p>
 
----
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=ParshSharma&style=for-the-badge&color=6366f1&label=Profile+Views" alt="Profile Views" />
+</div>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=shubhamfule&style=for-the-badge&color=6366f1&label=Profile+Views" />
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
 </div>
-<div align="center">
-  <img src="https://raw.githubusercontent.com/shubhamfule/shubhamfule/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-</div>
----
 
-⭐ Don't forget to star my repositories if you find them useful!
+
+<div align="center">
+  <h3>⭐ Don't forget to star my repositories if you find them useful!</h3>
+  <p>Made by shubham fule</p>
+</div>
