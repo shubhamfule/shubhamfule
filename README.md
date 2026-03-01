@@ -49,7 +49,9 @@
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=shubhamfule&style=for-the-badge&color=6366f1&label=Profile+Views" />
 </div>
-
+<div align="center">
+  <img src="https://raw.githubusercontent.com/shubhamfule/shubhamfule/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+</div>
 ---
 
 ⭐ Don't forget to star my repositories if you find them useful!
