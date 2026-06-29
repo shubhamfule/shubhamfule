@@ -1,7 +1,7 @@
 # <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30"> Hello, I'm Shubham Fule!
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Outfit&weight=700&size=35&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=600&height=80&lines=Software+Developer;C+%7C+C%2B%2B+Programmer;Java+%26+Python+Learner;Full+Stack+Developer" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Outfit&weight=700&size=35&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=600&height=80&;Full+Stack+Developer" />
 </p>
 
 ---
